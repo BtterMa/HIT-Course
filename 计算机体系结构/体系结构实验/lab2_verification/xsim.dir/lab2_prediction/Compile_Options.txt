@@ -1,0 +1,1 @@
+"tb_lab2" -s "lab2_prediction" -debug "typical" -timescale "1ns/1ps" 

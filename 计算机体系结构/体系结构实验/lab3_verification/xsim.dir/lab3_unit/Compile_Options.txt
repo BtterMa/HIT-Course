@@ -1,0 +1,1 @@
+"tb_cache" -s "lab3_unit" -debug "typical" -timescale "1ns/1ps" 

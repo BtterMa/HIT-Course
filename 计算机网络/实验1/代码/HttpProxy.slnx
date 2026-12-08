@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="HttpProxy/HttpProxy.vcxproj" Id="43e3cf90-5302-48f7-8920-6df6c582eae3" />
+</Solution>

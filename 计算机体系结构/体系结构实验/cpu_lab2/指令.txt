@@ -1,0 +1,9 @@
+add_wave -radix hex /tb/soc/inst_sram_addr
+add_wave -radix hex /tb/soc/your_cpu/if_stage/d_if_pc
+add_wave -radix hex /tb/soc/your_cpu/id_stage/d_id_pc
+add_wave -radix hex /tb/soc/your_cpu/exe_stage/d_exe_pc
+add_wave -radix hex /tb/soc/your_cpu/mem_stage/d_mem_pc
+add_wave -radix hex /tb/soc/your_cpu/wb_stage/d_wb_pc
+
+restart
+run 1 us
